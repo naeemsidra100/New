@@ -1,0 +1,254 @@
+HTML
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI School Website</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f9ff;
+      color:#222;
+    }
+
+    /* Navbar */
+    nav{
+      background:#0a4da3;
+      padding:15px 40px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .logo{
+      color:white;
+      font-size:24px;
+      font-weight:bold;
+    }
+
+    .nav-links{
+      list-style:none;
+      display:flex;
+      gap:25px;
+    }
+
+    .nav-links a{
+      text-decoration:none;
+      color:white;
+      font-size:18px;
+      transition:0.3s;
+    }
+
+    .nav-links a:hover{
+      color:#cfe4ff;
+    }
+
+    /* Hero Section */
+    .hero{
+      height:90vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+      background:linear-gradient(to right,#0a4da3,#4da6ff);
+      color:white;
+    }
+
+    .hero-content h1{
+      font-size:50px;
+      margin-bottom:20px;
+    }
+
+    .hero-content p{
+      font-size:20px;
+      margin-bottom:25px;
+    }
+
+    .btn{
+      background:white;
+      color:#0a4da3;
+      padding:12px 25px;
+      border:none;
+      border-radius:8px;
+      font-size:18px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#dcecff;
+    }
+
+    /* About Section */
+    .about{
+      padding:70px 40px;
+      text-align:center;
+      background:white;
+    }
+
+    .about h2{
+      color:#0a4da3;
+      margin-bottom:20px;
+      font-size:38px;
+    }
+
+    .about p{
+      max-width:800px;
+      margin:auto;
+      font-size:18px;
+      line-height:1.8;
+    }
+
+    /* Programs Section */
+    .programs{
+      padding:70px 40px;
+      background:#eef5ff;
+      text-align:center;
+    }
+
+    .programs h2{
+      color:#0a4da3;
+      margin-bottom:40px;
+      font-size:38px;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:white;
+      padding:25px;
+      border-radius:15px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+    }
+
+    .card h3{
+      color:#0a4da3;
+      margin-bottom:15px;
+    }
+
+    /* Footer */
+    footer{
+      background:#0a4da3;
+      color:white;
+      text-align:center;
+      padding:15px;
+    }
+
+    /* Responsive */
+    @media(max-width:768px){
+      .hero-content h1{
+        font-size:35px;
+      }
+
+      .hero-content p{
+        font-size:17px;
+      }
+
+      nav{
+        flex-direction:column;
+        gap:15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">AI School</div>
+
+<ul class="nav-links">
+  <li><a href="index.html">Home</a></li>
+  <li><a href="about.html">About</a></li>
+  <li><a href="courses.html">Courses</a></li>
+  <li><a href="contact.html">Contact</a></li>
+</ul>
+  </nav>
+
+  <!-- Home Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Welcome to AI Powered School</h1>
+      <p>
+        Learning AI, Robotics, Entrepreneurship & Islamic Montessori Education
+      </p>
+
+      <button class="btn" onclick="showMessage()">
+        Explore More
+      </button>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <h2>About Us</h2>
+
+    <p>
+      Our school is a modern AI powered educational institute where students
+      learn technology, robotics, coding and entrepreneurship along with
+      Islamic values and Montessori based learning.
+    </p>
+  </section>
+
+  <!-- Programs Section -->
+  <section class="programs" id="programs">
+
+    <h2>Our Programs</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>Artificial Intelligence</h3>
+        <p>Students learn AI tools and smart technologies.</p>
+      </div>
+
+      <div class="card">
+        <h3>Robotics</h3>
+        <p>Hands-on robotics and innovation projects.</p>
+      </div>
+
+      <div class="card">
+        <h3>Entrepreneurship</h3>
+        <p>Business ideas and leadership development.</p>
+      </div>
+
+      <div class="card">
+        <h3>Web Development</h3>
+        <p>HTML, CSS and JavaScript learning programs.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 AI Powered School | All Rights Reserved</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    function showMessage(){
+      alert("Welcome to our AI Powered School Website!");
+    }
+  </script>
+
+</body>
+</html>
